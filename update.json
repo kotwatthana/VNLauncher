@@ -1,6 +1,6 @@
 {
-  "versionCode": 14,
-  "versionName": "2.11",
-  "apkUrl": "https://github.com/kotwatthana/VNLauncher/releases/download/V2.11/NLauncher-v2.11-debug.apk",
-  "notes": "ปุ่มลอย: เมนูไม่ทับปุ่มลอย (วางตามตำแหน่งจริงบนจอ) + ปิดจอซ่อนแถบล่างของระบบด้วย"
+  "versionCode": 15,
+  "versionName": "2.12",
+  "apkUrl": "https://github.com/kotwatthana/VNLauncher/releases/download/V2.12/NLauncher-v2.12-debug.apk",
+  "notes": "เพิ่มตัวรับไฟล์จากมือถือ (ตั้งค่า > ไฟล์) — ส่งไฟล์จากแอป NetaGpsSender เข้าจอได้ เก็บที่ Download/NETA"
 }
