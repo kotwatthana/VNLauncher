@@ -1,6 +1,6 @@
 {
-  "versionCode": 12,
-  "versionName": "2.9",
-  "apkUrl": "https://github.com/kotwatthana/VNLauncher/releases/download/V2.9/NLauncher-v2.9-debug.apk",
-  "notes": "GPS แบบ WiFi รู้จักแอป NetaGpsSender: ตอบการค้นหาจอ (มือถือตั้ง IP เอง) + รับตำแหน่ง NETAGPS + ตอบ ACK (พอร์ตเริ่มต้น 5055)"
+  "versionCode": 13,
+  "versionName": "2.10",
+  "apkUrl": "https://github.com/kotwatthana/VNLauncher/releases/download/V2.10/NLauncher-v2.10-debug.apk",
+  "notes": "ปุ่มลอย: ไม่หลุดขอบจอ, เมนูกว้างพอไม่ถูกตัด, เปิดลง/ขึ้นตามพื้นที่ที่เหลือ, แตะที่ว่างแล้วเมนูหุบ"
 }
