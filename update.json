@@ -1,6 +1,6 @@
 {
-  "versionCode": 8,
-  "versionName": "2.5",
-  "apkUrl": "https://github.com/kotwatthana/VNLauncher/releases/download/V2.5/NLauncher-v2.5-debug.apk",
-  "notes": "แสดงเวอร์ชัน + ปุ่มตรวจหาอัพเดทในตั้งค่า + ปัดลงปิดลิ้นชักจากตรงไหนก็ได้ (เลื่อนลิสต์สุดบนก่อน)"
+  "versionCode": 9,
+  "versionName": "2.6",
+  "apkUrl": "https://github.com/kotwatthana/VNLauncher/releases/download/V2.6/NLauncher-v2.6-debug.apk",
+  "notes": "ปุ่มลอยช่วยเหลือ: ย้อนกลับ/หน้าหลัก/รีเซนต์ + เพิ่ม/ลดแสง + ปิดจอ (กดค้าง 3 วิปลุก)"
 }
