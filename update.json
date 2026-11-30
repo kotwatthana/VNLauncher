@@ -1,6 +1,6 @@
 {
-  "versionCode": 13,
-  "versionName": "2.10",
-  "apkUrl": "https://github.com/kotwatthana/VNLauncher/releases/download/V2.10/NLauncher-v2.10-debug.apk",
-  "notes": "ปุ่มลอย: ไม่หลุดขอบจอ, เมนูกว้างพอไม่ถูกตัด, เปิดลง/ขึ้นตามพื้นที่ที่เหลือ, แตะที่ว่างแล้วเมนูหุบ"
+  "versionCode": 14,
+  "versionName": "2.11",
+  "apkUrl": "https://github.com/kotwatthana/VNLauncher/releases/download/V2.11/NLauncher-v2.11-debug.apk",
+  "notes": "ปุ่มลอย: เมนูไม่ทับปุ่มลอย (วางตามตำแหน่งจริงบนจอ) + ปิดจอซ่อนแถบล่างของระบบด้วย"
 }
