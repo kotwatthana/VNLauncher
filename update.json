@@ -1,6 +1,6 @@
 {
-  "versionCode": 9,
-  "versionName": "2.6",
-  "apkUrl": "https://github.com/kotwatthana/VNLauncher/releases/download/V2.6/NLauncher-v2.6-debug.apk",
-  "notes": "ปุ่มลอยช่วยเหลือ: ย้อนกลับ/หน้าหลัก/รีเซนต์ + เพิ่ม/ลดแสง + ปิดจอ (กดค้าง 3 วิปลุก)"
+  "versionCode": 10,
+  "versionName": "2.7",
+  "apkUrl": "https://github.com/kotwatthana/VNLauncher/releases/download/V2.7/NLauncher-v2.7-debug.apk",
+  "notes": "GPS Bridge (USB u-blox 7 / WiFi UDP ป้อนเข้า GPS ของจอ, ปิดเป็นค่าเริ่มต้น) + หน้าตั้งค่าแบบแท็กแยกหมวด"
 }
