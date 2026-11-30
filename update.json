@@ -1,6 +1,6 @@
 {
-  "versionCode": 10,
-  "versionName": "2.7",
-  "apkUrl": "https://github.com/kotwatthana/VNLauncher/releases/download/V2.7/NLauncher-v2.7-debug.apk",
-  "notes": "GPS Bridge (USB u-blox 7 / WiFi UDP ป้อนเข้า GPS ของจอ, ปิดเป็นค่าเริ่มต้น) + หน้าตั้งค่าแบบแท็กแยกหมวด"
+  "versionCode": 11,
+  "versionName": "2.8",
+  "apkUrl": "https://github.com/kotwatthana/VNLauncher/releases/download/V2.8/NLauncher-v2.8-debug.apk",
+  "notes": "ปุ่มลอยไม่ต้องขอสิทธิ์ overlay (เปิด Accessibility ครั้งเดียวแล้วขึ้นเอง) + เปิดหน้าหลักเองหลังบูต"
 }
