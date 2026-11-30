@@ -1,6 +1,6 @@
 {
-  "versionCode": 15,
-  "versionName": "2.12",
-  "apkUrl": "https://github.com/kotwatthana/VNLauncher/releases/download/V2.12/NLauncher-v2.12-debug.apk",
-  "notes": "เพิ่มตัวรับไฟล์จากมือถือ (ตั้งค่า > ไฟล์) — ส่งไฟล์จากแอป NetaGpsSender เข้าจอได้ เก็บที่ Download/NETA"
+  "versionCode": 16,
+  "versionName": "2.13",
+  "apkUrl": "https://github.com/kotwatthana/VNLauncher/releases/download/V2.13/NLauncher-v2.13-debug.apk",
+  "notes": "แถบบนแสดง IP / ความเร็วเน็ต / สถานะ GPS · โหลดอัพเดทแสดง % · จอตอบการค้นหาจากมือถือได้แม้ปิด GPS (เมื่อเปิดตัวรับไฟล์)"
 }
