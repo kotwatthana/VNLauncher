@@ -1,6 +1,6 @@
 {
-  "versionCode": 16,
-  "versionName": "2.13",
-  "apkUrl": "https://github.com/kotwatthana/VNLauncher/releases/download/V2.13/NLauncher-v2.13-debug.apk",
-  "notes": "แถบบนแสดง IP / ความเร็วเน็ต / สถานะ GPS · โหลดอัพเดทแสดง % · จอตอบการค้นหาจากมือถือได้แม้ปิด GPS (เมื่อเปิดตัวรับไฟล์)"
+  "versionCode": 17,
+  "versionName": "2.14",
+  "apkUrl": "https://github.com/kotwatthana/VNLauncher/releases/download/V2.14/NLauncher-v2.14-debug.apk",
+  "notes": "ไฟล์เดียวลงได้ทุกเครื่อง (universal) · แถบบนเหลือ IP อยู่กลาง (แตะดูเน็ต/GPS) · มีตัวเลือกรูปพื้นหลังในตัว · ลดแสงดับทั้งจอเหมือนปิดจอ · รับจุดหมาย/ลิงก์แผนที่จากมือถือแล้วเปิดนำทาง · แก้แป้นพิมพ์เด้งเองตอนเปิดเครื่อง/กลับหน้าหลัก"
 }
