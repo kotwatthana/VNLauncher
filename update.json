@@ -1,6 +1,6 @@
 {
-  "versionCode": 18,
-  "versionName": "2.15",
-  "apkUrl": "https://github.com/kotwatthana/VNLauncher/releases/download/V2.15/NLauncher-v2.15-debug.apk",
-  "notes": "แถบแอร์คุมแอร์จริงผ่าน CAN แล้ว (ไม่ใช่ตัวจำลอง) · ต่อ CarInfoService ของแอปโรงงาน: อ่าน/สั่งอุณหภูมิ พัดลม วนใน ไล่ฝ้า ทิศลม แล้วแอร์รถเปลี่ยนตาม (A/C เปิดได้ ปิดใช้ปุ่มโรงงาน) · ไม่มีแอปโรงงานจะกลับไปใช้ตัวจำลองเอง · แถบบนคืนความเร็วเน็ต+GPS มุมขวา IP ยังอยู่กลาง"
+  "versionCode": 19,
+  "versionName": "2.16",
+  "apkUrl": "https://github.com/kotwatthana/VNLauncher/releases/download/V2.16/NLauncher-v2.16-debug.apk",
+  "notes": "แก้ปุ่มหรี่แสงที่กดแล้วดำสนิท — กลับมาหรี่แบบโปร่งๆ (เห็นจอทะลุ หรี่ตามระดับ) แต่ยังคลุมเต็มจอรวมแถบล่างโรงงาน · ปิดจอยังดำเต็มเหมือนเดิม · ระหว่างหรี่แสงแตะทะลุไปแอปข้างล่างไม่ได้ (ข้อแลกของการคลุมเต็มจอ)"
 }
