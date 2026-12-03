@@ -1,6 +1,6 @@
 {
-  "versionCode": 17,
-  "versionName": "2.14",
-  "apkUrl": "https://github.com/kotwatthana/VNLauncher/releases/download/V2.14/NLauncher-v2.14-debug.apk",
-  "notes": "ไฟล์เดียวลงได้ทุกเครื่อง (universal) · แถบบนเหลือ IP อยู่กลาง (แตะดูเน็ต/GPS) · มีตัวเลือกรูปพื้นหลังในตัว · ลดแสงดับทั้งจอเหมือนปิดจอ · รับจุดหมาย/ลิงก์แผนที่จากมือถือแล้วเปิดนำทาง · แก้แป้นพิมพ์เด้งเองตอนเปิดเครื่อง/กลับหน้าหลัก"
+  "versionCode": 18,
+  "versionName": "2.15",
+  "apkUrl": "https://github.com/kotwatthana/VNLauncher/releases/download/V2.15/NLauncher-v2.15-debug.apk",
+  "notes": "แถบแอร์คุมแอร์จริงผ่าน CAN แล้ว (ไม่ใช่ตัวจำลอง) · ต่อ CarInfoService ของแอปโรงงาน: อ่าน/สั่งอุณหภูมิ พัดลม วนใน ไล่ฝ้า ทิศลม แล้วแอร์รถเปลี่ยนตาม (A/C เปิดได้ ปิดใช้ปุ่มโรงงาน) · ไม่มีแอปโรงงานจะกลับไปใช้ตัวจำลองเอง · แถบบนคืนความเร็วเน็ต+GPS มุมขวา IP ยังอยู่กลาง"
 }
