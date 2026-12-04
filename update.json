@@ -1,6 +1,6 @@
 {
-  "versionCode": 21,
-  "versionName": "2.18",
-  "apkUrl": "https://github.com/kotwatthana/VNLauncher/releases/download/V2.18/NLauncher-v2.18-debug.apk",
-  "notes": "IP อยู่กลางจอจริงแล้ว ไม่วิ่งซ้ายขวาตาม speed · แยก IP เป็นชั้นของตัวเอง จับกลางจอตรงๆ (centerInParent) ไม่ขึ้นกับความกว้างของ speed/GPS · speed/GPS มุมขวายังอยู่ครบเหมือนเดิม"
+  "versionCode": 22,
+  "versionName": "2.19",
+  "apkUrl": "https://github.com/kotwatthana/VNLauncher/releases/download/V2.19/NLauncher-v2.19-debug.apk",
+  "notes": "แก้ลง/ถอนแอปแล้ว launcher ไม่อัพเดทรายการ — กลับเข้าหน้าหลักอ่านรายชื่อแอปใหม่ทุกครั้ง + ฟัง broadcast ติดตั้ง/ถอน/อัปเดตแอปแบบสด · ทั้งลิ้นชักและไอคอนหน้าหลักอัปเดตตาม แอปที่ถอนหลุดจากหน้าหลักเอง"
 }
