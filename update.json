@@ -1,6 +1,6 @@
 {
-  "versionCode": 22,
-  "versionName": "2.19",
-  "apkUrl": "https://github.com/kotwatthana/VNLauncher/releases/download/V2.19/NLauncher-v2.19-debug.apk",
-  "notes": "แก้ลง/ถอนแอปแล้ว launcher ไม่อัพเดทรายการ — กลับเข้าหน้าหลักอ่านรายชื่อแอปใหม่ทุกครั้ง + ฟัง broadcast ติดตั้ง/ถอน/อัปเดตแอปแบบสด · ทั้งลิ้นชักและไอคอนหน้าหลักอัปเดตตาม แอปที่ถอนหลุดจากหน้าหลักเอง"
+  "versionCode": 23,
+  "versionName": "2.20",
+  "apkUrl": "https://github.com/kotwatthana/VNLauncher/releases/download/V2.20/NLauncher-v2.20-debug.apk",
+  "notes": "แก้กดถอนแอปในหน้าหลักไม่ได้ — เพิ่มสิทธิ์ REQUEST_DELETE_PACKAGES (Android 8+ บล็อก intent ถอนแอปถ้าไม่มีสิทธิ์นี้ เลยกดแล้วเงียบ) · กดค้างไอคอนหน้าหลัก → ถอนการติดตั้ง จะขึ้นหน้ายืนยันถอนตามปกติ"
 }
