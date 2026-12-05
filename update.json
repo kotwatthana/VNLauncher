@@ -1,6 +1,6 @@
 {
-  "versionCode": 25,
-  "versionName": "2.22",
-  "apkUrl": "https://github.com/kotwatthana/VNLauncher/releases/download/V2.22/NLauncher-v2.22-debug.apk",
-  "notes": "ปุ่ม A/C = สวิตช์เปิด/ปิด 'ตัวตั้งอุณหภูมิ' ของแอป (กดได้สองทางเสมอ) · เปิด=ใช้ปุ่ม +/- ตั้งอุณหภูมิ (ไฟติด) · ปิด=บายพาสไปใช้ของรถ (+/- เทา ตัวเลขจาง) · จำสถานะข้ามเปิดแอป · การอ่านอุณหภูมิจาก ESP ผ่าน Bluetooth ยังไม่ได้ทำ รอรอบถัดไป"
+  "versionCode": 26,
+  "versionName": "2.23",
+  "apkUrl": "https://github.com/kotwatthana/VNLauncher/releases/download/V2.23/NLauncher-v2.23-debug.apk",
+  "notes": "เพิ่มปุ่มล้างการแจ้งเตือนบนแถบบน (รูประฆังขีดทับ ข้างไอคอน Wi-Fi) — กดล้างแจ้งเตือนบนสเตตัสบาร์ (ใช้ NotificationListener เดิม) · ล้างได้เฉพาะแจ้งเตือนที่ปัดทิ้งได้ · งานค้าง เช่น กำลังดาวน์โหลด Android ไม่ให้ปัดทิ้ง จะยังค้าง"
 }
