@@ -1,6 +1,6 @@
 {
-  "versionCode": 24,
-  "versionName": "2.21",
-  "apkUrl": "https://github.com/kotwatthana/VNLauncher/releases/download/V2.21/NLauncher-v2.21-debug.apk",
-  "notes": "ปุ่ม A/C เปลี่ยนเป็น 'กดเพื่อเปิดแอร์ให้เริ่มตั้งอุณหภูมิได้' แทน toggle ที่ปิดไม่ได้ · กดตอนปิด=เปิดแอร์ (ปลดล็อกตั้งอุณหภูมิ/พัดลม/โหมด) · กดตอนเปิดอยู่=ไม่ทำอะไร (ไม่เด้งหน้าแอร์โรงงาน) · ไฟติดเมื่อแอร์เปิด · ปุ่มอื่นเหมือนเดิม"
+  "versionCode": 25,
+  "versionName": "2.22",
+  "apkUrl": "https://github.com/kotwatthana/VNLauncher/releases/download/V2.22/NLauncher-v2.22-debug.apk",
+  "notes": "ปุ่ม A/C = สวิตช์เปิด/ปิด 'ตัวตั้งอุณหภูมิ' ของแอป (กดได้สองทางเสมอ) · เปิด=ใช้ปุ่ม +/- ตั้งอุณหภูมิ (ไฟติด) · ปิด=บายพาสไปใช้ของรถ (+/- เทา ตัวเลขจาง) · จำสถานะข้ามเปิดแอป · การอ่านอุณหภูมิจาก ESP ผ่าน Bluetooth ยังไม่ได้ทำ รอรอบถัดไป"
 }
