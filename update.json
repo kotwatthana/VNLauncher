@@ -1,6 +1,6 @@
 {
-  "versionCode": 29,
-  "versionName": "2.26",
-  "apkUrl": "https://github.com/kotwatthana/VNLauncher/releases/download/V2.26/NLauncher-v2.26-debug.apk",
-  "notes": "ตัวเลขอุณหภูมิบนแถบแอร์โชว์ค่าที่ตั้งไว้เสมอ ไม่วิ่งตามแอร์รถอีก (ตั้งไว้เท่าไหร่เท่านั้น แม้ตอนบายพาส/ปิด thermostat) · กลับมาหน้าหลักเร็วขึ้น: ขึ้น UI ก่อน แล้วค่อยโหลดรูปพื้นหลัง/รายการแอปตามทีหลัง (เดิมโหลดทั้งหมดก่อนจึงรู้สึกช้า)"
+  "versionCode": 30,
+  "versionName": "2.27",
+  "apkUrl": "https://github.com/kotwatthana/VNLauncher/releases/download/V2.27/NLauncher-v2.27-debug.apk",
+  "notes": "ปรับขนาดปุ่มลอยได้: ตั้งค่า > ปุ่มลอย > ขนาดปุ่มลอย (เล็ก/ปกติ/ใหญ่/ใหญ่มาก) — ปรับทั้งตัวปุ่มและเมนูที่กางออก (Back/Home/Recents/หรี่แสง/ปิดจอ) พร้อมกัน กดแล้วเปลี่ยนขนาดทันที"
 }
