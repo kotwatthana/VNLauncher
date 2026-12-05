@@ -1,6 +1,6 @@
 {
-  "versionCode": 26,
-  "versionName": "2.23",
-  "apkUrl": "https://github.com/kotwatthana/VNLauncher/releases/download/V2.23/NLauncher-v2.23-debug.apk",
-  "notes": "เพิ่มปุ่มล้างการแจ้งเตือนบนแถบบน (รูประฆังขีดทับ ข้างไอคอน Wi-Fi) — กดล้างแจ้งเตือนบนสเตตัสบาร์ (ใช้ NotificationListener เดิม) · ล้างได้เฉพาะแจ้งเตือนที่ปัดทิ้งได้ · งานค้าง เช่น กำลังดาวน์โหลด Android ไม่ให้ปัดทิ้ง จะยังค้าง"
+  "versionCode": 27,
+  "versionName": "2.24",
+  "apkUrl": "https://github.com/kotwatthana/VNLauncher/releases/download/V2.24/NLauncher-v2.24-debug.apk",
+  "notes": "ปรับขนาด UI ได้ (ตั้งค่า > หน้าตา > ขนาดหน้าจอ: เล็ก/ปกติ/ใหญ่/ใหญ่มาก) · ระบบ thermostat อัตโนมัติ: +/- ตั้งอุณหภูมิเป้าหมาย, ปุ่ม A/C เปิด/ปิดระบบ (เปิด=แอปคุมคอมอัตโนมัติ ผ่อนคอมเมื่อใกล้เป้า ดับเมื่อถึงเป้า, ปิด=บายพาสใช้แอร์รถ) · ปุ่มทดสอบแอร์ (แท็บ แอร์) มีตัวเลื่อนอุณหภูมิห้องจำลอง ดูว่าคอมสั่งกี่ % · ค่าห้องจริงรอ ESP ต่อ Bluetooth ทีหลัง"
 }
