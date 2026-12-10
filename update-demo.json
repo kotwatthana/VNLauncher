@@ -1,6 +1,6 @@
 {
-  "versionCode": 34,
-  "versionName": "3.0",
-  "apkUrl": "https://github.com/kotwatthana/VNLauncher/releases/download/V3.0/NLauncher-v3.0-debug.apk",
-  "notes": "V3.0 (เวอร์ชันจริง): บูตแล้วหน่วง 2 วิค่อยเข้าหน้าหลัก · เพิ่มปุ่มติดตั้ง Aptoide ในตั้งค่า · เพิ่ม QR โหลดแอปมือถือ NETA-GPS ตัวล่าสุด"
+  "versionCode": 35,
+  "versionName": "3.0.1",
+  "apkUrl": "https://github.com/kotwatthana/VNLauncher/releases/download/V3.0.1/NLauncher-v3.0.1-debug.apk",
+  "notes": "V3.0.1 (เดโม): แก้ QR หน้าโหลดแอป NETA-GPS ให้สแกนแล้วโหลดไฟล์ติดตั้งตัวล่าสุดทันที ไม่ต้องกดเอง (ชี้ลิงก์ดาวน์โหลดตรง)"
 }
