@@ -1,6 +1,6 @@
 {
-  "versionCode": 33,
-  "versionName": "2.30",
-  "apkUrl": "https://github.com/kotwatthana/VNLauncher/releases/download/V2.30/NLauncher-v2.30-debug.apk",
-  "notes": "แชร์จุดหมายจาก Google Maps มือถือ → เข้า Google Maps บนจอตรงๆ ไม่เด้งหน้า \"เปิดด้วย\" อีก (เปิดแมพก่อนแล้วส่งจุดหมายเข้าไป ยิงเข้าแพ็กเกจ Google Maps ตรงๆ)"
+  "versionCode": 34,
+  "versionName": "3.0",
+  "apkUrl": "https://github.com/kotwatthana/VNLauncher/releases/download/V3.0/NLauncher-v3.0-debug.apk",
+  "notes": "V3.0 (เวอร์ชันจริง): บูตแล้วหน่วง 2 วิค่อยเข้าหน้าหลัก · เพิ่มปุ่มติดตั้ง Aptoide ในตั้งค่า · เพิ่ม QR โหลดแอปมือถือ NETA-GPS ตัวล่าสุด"
 }
