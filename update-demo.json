@@ -1,6 +1,6 @@
 {
-  "versionCode": 42,
-  "versionName": "3.0.8",
-  "apkUrl": "https://github.com/kotwatthana/VNLauncher/releases/download/V3.0.8/NLauncher-v3.0.8-debug.apk",
-  "notes": "V3.0.8 (เดโม): เอาปุ่ม power ออก (ยืนยันจากโค้ดโรงงาน: ปิดแอร์เป็น native ของ MainUI แอปนอกสั่งไม่ได้) · เปลี่ยนพัดลมเป็นปุ่ม −/+ แบบตั้งอุณหภูมิ · แถบแอร์: อุณหภูมิ −/+, A/C, พัดลม −/+"
+  "versionCode": 43,
+  "versionName": "3.0.9",
+  "apkUrl": "https://github.com/kotwatthana/VNLauncher/releases/download/V3.0.9/NLauncher-v3.0.9-debug.apk",
+  "notes": "V3.0.9 (เดโม): จัดแถบแอร์ใหม่ — กลุ่ม −/+ อุณหภูมิกับพัดลมอยู่ติดกันทางซ้าย, ปุ่ม A/C แยกไปทางขวาข้างปุ่มตั้งค่า, ปุ่มตั้งค่าอยู่ขวาสุดเหมือนเดิม"
 }
