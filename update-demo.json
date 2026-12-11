@@ -1,6 +1,6 @@
 {
-  "versionCode": 38,
-  "versionName": "3.0.4",
-  "apkUrl": "https://github.com/kotwatthana/VNLauncher/releases/download/V3.0.4/NLauncher-v3.0.4-debug.apk",
-  "notes": "V3.0.4 (เดโม): แถบแอร์หน้าหลัก เอาทิศลม/วนใน-นอก/ไล่ฝ้าออก ใส่ปุ่มเปิด-ปิดแอร์ (ปิดทั้งแอร์+พัดลม) แทน · ระบบปรับอุณหภูมิอัตโนมัติทำงานเบื้องหลังตลอด"
+  "versionCode": 39,
+  "versionName": "3.0.5",
+  "apkUrl": "https://github.com/kotwatthana/VNLauncher/releases/download/V3.0.5/NLauncher-v3.0.5-debug.apk",
+  "notes": "V3.0.5 (เดโม): ปุ่มเปิด-ปิดแอร์แยกเป็นปุ่มของตัวเอง ไม่แทนปุ่ม A/C เดิม (แก้จาก 3.0.4) · แถบล่าง: อุณหภูมิ −/+, A/C, พัดลม, เปิด-ปิด · thermostat ทำงานเบื้องหลังตลอด"
 }
