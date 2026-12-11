@@ -1,6 +1,6 @@
 {
-  "versionCode": 36,
-  "versionName": "3.0.2",
-  "apkUrl": "https://github.com/kotwatthana/VNLauncher/releases/download/V3.0.2/NLauncher-v3.0.2-debug.apk",
-  "notes": "V3.0.2 (เดโม): ซับพอตกล่อง ESP เดิม 'Air' อ่านอุณหภูมิห้องผ่านบลูทูธมาป้อนระบบปรับแอร์ · เลือก/เปลี่ยนอุปกรณ์ได้ในตั้งค่า > แอร์ · จำไว้แล้วรีคอนเน็คเองตอนเปิดเครื่อง"
+  "versionCode": 37,
+  "versionName": "3.0.3",
+  "apkUrl": "https://github.com/kotwatthana/VNLauncher/releases/download/V3.0.3/NLauncher-v3.0.3-debug.apk",
+  "notes": "V3.0.3 (เดโม): แก้อุณหภูมิห้องหน้าหลักเด้งสลับไปมา — เมื่อเปิดเซ็นเซอร์ ESP ให้ยึดค่าจาก ESP แหล่งเดียว ไม่ใช้ค่า nInTemp จาก CAN อีก"
 }
