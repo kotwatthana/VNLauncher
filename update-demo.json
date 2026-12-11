@@ -1,6 +1,6 @@
 {
-  "versionCode": 37,
-  "versionName": "3.0.3",
-  "apkUrl": "https://github.com/kotwatthana/VNLauncher/releases/download/V3.0.3/NLauncher-v3.0.3-debug.apk",
-  "notes": "V3.0.3 (เดโม): แก้อุณหภูมิห้องหน้าหลักเด้งสลับไปมา — เมื่อเปิดเซ็นเซอร์ ESP ให้ยึดค่าจาก ESP แหล่งเดียว ไม่ใช้ค่า nInTemp จาก CAN อีก"
+  "versionCode": 38,
+  "versionName": "3.0.4",
+  "apkUrl": "https://github.com/kotwatthana/VNLauncher/releases/download/V3.0.4/NLauncher-v3.0.4-debug.apk",
+  "notes": "V3.0.4 (เดโม): แถบแอร์หน้าหลัก เอาทิศลม/วนใน-นอก/ไล่ฝ้าออก ใส่ปุ่มเปิด-ปิดแอร์ (ปิดทั้งแอร์+พัดลม) แทน · ระบบปรับอุณหภูมิอัตโนมัติทำงานเบื้องหลังตลอด"
 }
