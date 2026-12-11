@@ -1,6 +1,6 @@
 {
-  "versionCode": 41,
-  "versionName": "3.0.7",
-  "apkUrl": "https://github.com/kotwatthana/VNLauncher/releases/download/V3.0.7/NLauncher-v3.0.7-debug.apk",
-  "notes": "V3.0.7 (เดโม): แก้อัพเดทโหลดเสร็จแล้วไม่เด้งหน้าติดตั้ง (ต้องกดซ้ำ) · ปุ่ม power ไม่เซ็ตแอร์เป็น 24 อีก = ปิด/เปิดพัดลมอย่างเดียว (CAN ไม่มีคำสั่งปิดแอร์ตรงๆ) · คุมอุณหภูมิแยกอิสระ"
+  "versionCode": 42,
+  "versionName": "3.0.8",
+  "apkUrl": "https://github.com/kotwatthana/VNLauncher/releases/download/V3.0.8/NLauncher-v3.0.8-debug.apk",
+  "notes": "V3.0.8 (เดโม): เอาปุ่ม power ออก (ยืนยันจากโค้ดโรงงาน: ปิดแอร์เป็น native ของ MainUI แอปนอกสั่งไม่ได้) · เปลี่ยนพัดลมเป็นปุ่ม −/+ แบบตั้งอุณหภูมิ · แถบแอร์: อุณหภูมิ −/+, A/C, พัดลม −/+"
 }
