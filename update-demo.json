@@ -1,6 +1,6 @@
 {
-  "versionCode": 48,
-  "versionName": "3.1.3",
-  "apkUrl": "https://github.com/kotwatthana/VNLauncher/releases/download/V3.1.3/NLauncher-v3.1.3-debug.apk",
-  "notes": "V3.1.3 (เดโม): ยกเครื่องหน้าตั้งค่าทั้งหมดให้เป็นทรงรถ — เมนูหมวดเป็นแนวตั้งด้านซ้าย และทุกปุ่มเปิด-ปิดเป็น toggle switch card แตะทั้งกรอบ (เปิดหน้าหลักเมื่อบูต/ปุ่มลอย/GPS/รับไฟล์/เซ็นเซอร์ ESP/ขับแอร์ทดสอบ) ส่วนปุ่มสั่งงานยังเหมือนเดิม"
+  "versionCode": 49,
+  "versionName": "3.1.4",
+  "apkUrl": "https://github.com/kotwatthana/VNLauncher/releases/download/V3.1.4/NLauncher-v3.1.4-debug.apk",
+  "notes": "V3.1.4 (เดโม): ย้ายหมวด 'อัพเดท' ไปล่างสุด · ปุ่มลอยจางเองเมื่อไม่แตะเกิน 2 วิ แล้วสว่างเมื่อแตะ · เพิ่มสวิตช์เลือกรุ่น NETA V/V2/X ในหน้า 'หน้าตา' · ADAS ใช้ได้เฉพาะ V2 (เลือก V/X แล้วแท็บ ADAS และปุ่มปิด ADAS หน้าหลักจะซ่อน)"
 }
