@@ -1,6 +1,6 @@
 {
-  "versionCode": 43,
-  "versionName": "3.0.9",
-  "apkUrl": "https://github.com/kotwatthana/VNLauncher/releases/download/V3.0.9/NLauncher-v3.0.9-debug.apk",
-  "notes": "V3.0.9 (เดโม): จัดแถบแอร์ใหม่ — กลุ่ม −/+ อุณหภูมิกับพัดลมอยู่ติดกันทางซ้าย, ปุ่ม A/C แยกไปทางขวาข้างปุ่มตั้งค่า, ปุ่มตั้งค่าอยู่ขวาสุดเหมือนเดิม"
+  "versionCode": 44,
+  "versionName": "3.0.10",
+  "apkUrl": "https://github.com/kotwatthana/VNLauncher/releases/download/V3.0.10/NLauncher-v3.0.10-debug.apk",
+  "notes": "V3.0.10 (เดโม): เพิ่มปุ่ม \"ปิด ADAS\" ที่แถบล่างหน้าหลัก (ข้าง A/C) — ยังเป็นปุ่มเปล่า กดแล้วแจ้งว่ายังไม่ได้ตั้งค่าคำสั่ง รอคำสั่ง CAN จากผู้ใช้"
 }
