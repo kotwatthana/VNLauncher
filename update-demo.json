@@ -1,6 +1,6 @@
 {
-  "versionCode": 46,
-  "versionName": "3.1.1",
-  "apkUrl": "https://github.com/kotwatthana/VNLauncher/releases/download/V3.1.1/NLauncher-v3.1.1-debug.apk",
-  "notes": "V3.1.1 (เดโม): แก้ปุ่ม ปิด ADAS ตามทดสอบบนรถ — หน่วงแต่ละก้าว 200→600ms + กดนานขึ้น (แก้แตะไม่ติด) และทำเสร็จกลับหน้าหลักอัตโนมัติ พิกัดที่แตะยังเหมือนเดิม"
+  "versionCode": 47,
+  "versionName": "3.1.2",
+  "apkUrl": "https://github.com/kotwatthana/VNLauncher/releases/download/V3.1.2/NLauncher-v3.1.2-debug.apk",
+  "notes": "V3.1.2 (เดโม): ปรับหน้า ตั้งค่า → ADAS ให้เป็นทรงเหมือนหน้าช่วยขับขี่ของรถ — การ์ดแนวตั้ง ชื่อซ้าย toggle switch ขวา แตะตรงไหนในกรอบก็เปิด/ปิดได้ switch สีตาม accent"
 }
