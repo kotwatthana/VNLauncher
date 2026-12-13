@@ -1,6 +1,6 @@
 {
-  "versionCode": 45,
-  "versionName": "3.1.0",
-  "apkUrl": "https://github.com/kotwatthana/VNLauncher/releases/download/V3.1.0/NLauncher-v3.1.0-debug.apk",
-  "notes": "V3.1.0 (เดโม): ปุ่ม \"ปิด ADAS\" ทำงานจริง (ยกจากแอป NDP) — เพิ่มหมวด ตั้งค่า → ADAS เลือกปิด เตือนคนเดินถนน / เตือนออกนอกเลน กดปุ่มที่แถบล่างตอนหน้าจอ ADAS ของรถเปิดอยู่ ใช้บริการช่วยเหลือตัวเดียวกับปุ่มลอย"
+  "versionCode": 46,
+  "versionName": "3.1.1",
+  "apkUrl": "https://github.com/kotwatthana/VNLauncher/releases/download/V3.1.1/NLauncher-v3.1.1-debug.apk",
+  "notes": "V3.1.1 (เดโม): แก้ปุ่ม ปิด ADAS ตามทดสอบบนรถ — หน่วงแต่ละก้าว 200→600ms + กดนานขึ้น (แก้แตะไม่ติด) และทำเสร็จกลับหน้าหลักอัตโนมัติ พิกัดที่แตะยังเหมือนเดิม"
 }
