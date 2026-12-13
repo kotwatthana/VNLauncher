@@ -1,6 +1,6 @@
 {
-  "versionCode": 47,
-  "versionName": "3.1.2",
-  "apkUrl": "https://github.com/kotwatthana/VNLauncher/releases/download/V3.1.2/NLauncher-v3.1.2-debug.apk",
-  "notes": "V3.1.2 (เดโม): ปรับหน้า ตั้งค่า → ADAS ให้เป็นทรงเหมือนหน้าช่วยขับขี่ของรถ — การ์ดแนวตั้ง ชื่อซ้าย toggle switch ขวา แตะตรงไหนในกรอบก็เปิด/ปิดได้ switch สีตาม accent"
+  "versionCode": 48,
+  "versionName": "3.1.3",
+  "apkUrl": "https://github.com/kotwatthana/VNLauncher/releases/download/V3.1.3/NLauncher-v3.1.3-debug.apk",
+  "notes": "V3.1.3 (เดโม): ยกเครื่องหน้าตั้งค่าทั้งหมดให้เป็นทรงรถ — เมนูหมวดเป็นแนวตั้งด้านซ้าย และทุกปุ่มเปิด-ปิดเป็น toggle switch card แตะทั้งกรอบ (เปิดหน้าหลักเมื่อบูต/ปุ่มลอย/GPS/รับไฟล์/เซ็นเซอร์ ESP/ขับแอร์ทดสอบ) ส่วนปุ่มสั่งงานยังเหมือนเดิม"
 }
