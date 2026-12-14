@@ -1,6 +1,6 @@
 {
-  "versionCode": 54,
-  "versionName": "3.1.9",
-  "apkUrl": "https://github.com/kotwatthana/VNLauncher/releases/download/V3.1.9/NLauncher-v3.1.9-debug.apk",
-  "notes": "V3.1.9 (เดโม): แก้ 'เตือนออกนอกเลน' ให้กดยืนยันป๊อปอัพให้ด้วย — ตอนปิดเลนจอเด้งถาม 'โปรดยืนยัน...?' ตอนนี้กด 'ตกลง' ให้อัตโนมัติ (ด้วย id button_positive ใช้ได้ทุกภาษา, รอ ~1.5 วิ) · คนเดินเท้า/AEB ไม่มีป๊อปอัพจึงไม่กระทบ · ปิดครบตามลำดับ คนเดินเท้า→เลน(+ยืนยัน)→AEB"
+  "versionCode": 55,
+  "versionName": "3.1.10",
+  "apkUrl": "https://github.com/kotwatthana/VNLauncher/releases/download/V3.1.10/NLauncher-v3.1.10-debug.apk",
+  "notes": "V3.1.10 (เดโม): 'เบรกฉุกเฉินอัตโนมัติ (AEB)' ก็กดยืนยันป๊อปอัพให้ด้วยแล้ว (เหมือนเลน — กด 'ตกลง' id button_positive อัตโนมัติ) · ตอนนี้ทั้งเลน+AEB ยืนยันป๊อปอัพครบ (คนเดินเท้าเป็นปุ่มเลือก ไม่มีป๊อปอัพ) · ลำดับปิด คนเดินเท้า→เลน(+ยืนยัน)→AEB(+ยืนยัน)"
 }
