@@ -1,6 +1,6 @@
 {
-  "versionCode": 58,
-  "versionName": "3.1.13",
-  "apkUrl": "https://github.com/kotwatthana/VNLauncher/releases/download/V3.1.13/NLauncher-v3.1.13-debug.apk",
-  "notes": "V3.1.13 (เดโม): การ์ดเพลงหน้าหลักสลับเป็น 'สภาพอากาศ' ได้ (เฉพาะ V2) — ปุ่มสลับมุมขวาบน กดสลับ เพลง↔อากาศ (จำค่า) · อากาศดึงตามพิกัด GPS ปัจจุบัน อัปเดตทุก 30 นาที แสดงอุณหภูมิ/สภาพอากาศ/สถานที่/สูง-ต่ำ/เวลาอัปเดต · ใช้ Open-Meteo (ฟรี ไม่ต้องใช้คีย์ ส่งแค่พิกัดปัดเศษ ~1กม.) · ต้องเปิด GPS bridge ถึงจะได้ตำแหน่งจริง ไม่งั้นขึ้น 'รอสัญญาณ GPS'"
+  "versionCode": 59,
+  "versionName": "3.1.14",
+  "apkUrl": "https://github.com/kotwatthana/VNLauncher/releases/download/V3.1.14/NLauncher-v3.1.14-debug.apk",
+  "notes": "V3.1.14 (เดโม): การ์ดสภาพอากาศใช้ GPS ในตัวของเครื่อง (V2 มี GPS ในตัว ไม่ต้องเปิด GPS bridge) — ดึงตำแหน่งจาก LocationManager ของหัวเครื่องโดยตรง ถ้ายังไม่มีค่าจะขอ fix ใหม่ 1 ครั้ง · ยังมี GPS bridge เป็นตัวสำรอง · ครั้งแรกขอสิทธิ์ตำแหน่ง 1 ครั้ง"
 }
