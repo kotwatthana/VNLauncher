@@ -1,6 +1,6 @@
 {
-  "versionCode": 55,
-  "versionName": "3.1.10",
-  "apkUrl": "https://github.com/kotwatthana/VNLauncher/releases/download/V3.1.10/NLauncher-v3.1.10-debug.apk",
-  "notes": "V3.1.10 (เดโม): 'เบรกฉุกเฉินอัตโนมัติ (AEB)' ก็กดยืนยันป๊อปอัพให้ด้วยแล้ว (เหมือนเลน — กด 'ตกลง' id button_positive อัตโนมัติ) · ตอนนี้ทั้งเลน+AEB ยืนยันป๊อปอัพครบ (คนเดินเท้าเป็นปุ่มเลือก ไม่มีป๊อปอัพ) · ลำดับปิด คนเดินเท้า→เลน(+ยืนยัน)→AEB(+ยืนยัน)"
+  "versionCode": 56,
+  "versionName": "3.1.11",
+  "apkUrl": "https://github.com/kotwatthana/VNLauncher/releases/download/V3.1.11/NLauncher-v3.1.11-debug.apk",
+  "notes": "V3.1.11 (เดโม): แก้รูปที่ส่งจากมือถือมาตั้งวอลเปเปอร์แล้ว 'หมุน' (พื้นไปอยู่ขวา) — รูปแนวตั้งเก็บค่าหมุนไว้ใน EXIF แต่ decode ไม่ได้อ่าน · เพิ่ม ImageExif อ่าน EXIF orientation แล้วหมุนรูปให้ตั้งตรงก่อนแสดง (ทั้งวอลเปเปอร์จริงและรูปตัวอย่างในหน้าเลือก) รองรับ 90/180/270 · PNG ไม่มี EXIF ไม่กระทบ"
 }
