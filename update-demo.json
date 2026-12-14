@@ -1,6 +1,6 @@
 {
-  "versionCode": 59,
-  "versionName": "3.1.14",
-  "apkUrl": "https://github.com/kotwatthana/VNLauncher/releases/download/V3.1.14/NLauncher-v3.1.14-debug.apk",
-  "notes": "V3.1.14 (เดโม): การ์ดสภาพอากาศใช้ GPS ในตัวของเครื่อง (V2 มี GPS ในตัว ไม่ต้องเปิด GPS bridge) — ดึงตำแหน่งจาก LocationManager ของหัวเครื่องโดยตรง ถ้ายังไม่มีค่าจะขอ fix ใหม่ 1 ครั้ง · ยังมี GPS bridge เป็นตัวสำรอง · ครั้งแรกขอสิทธิ์ตำแหน่ง 1 ครั้ง"
+  "versionCode": 60,
+  "versionName": "3.1.15",
+  "apkUrl": "https://github.com/kotwatthana/VNLauncher/releases/download/V3.1.15/NLauncher-v3.1.15-debug.apk",
+  "notes": "V3.1.15 (เดโม): แก้ 'อัพเดทไม่เด้งเตือนเอง' ให้เด้งจริง — launcher เป็นแอปหน้าหลักค้างหน้าจอตลอด onResume เลยเช็คแค่ตอนบูตครั้งเดียว ถ้าตอนนั้นเน็ตยังไม่มา (หลังสตาร์ทรถ) เช็คล้มเหลวเงียบแล้วเงียบยาว 15 นาที · ตอนนี้เช็คต่อเนื่องขณะอยู่หน้า home (มี throttle ในตัว) + ถ้าล้มเหลว retry ใน ~1 นาที + กันเช็คซ้อน · หมายเหตุ: ระบบเด้งอัตโนมัติเริ่มจาก v3.1.12 ถ้าเครื่องต่ำกว่านั้นต้องกดเช็คเอง 1 ครั้งก่อน"
 }
