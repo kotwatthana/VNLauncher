@@ -1,6 +1,6 @@
 {
-  "versionCode": 61,
-  "versionName": "3.1.16",
-  "apkUrl": "https://github.com/kotwatthana/VNLauncher/releases/download/V3.1.16/NLauncher-v3.1.16-debug.apk",
-  "notes": "V3.1.16 (เดโม): การ์ดอากาศโชว์ชื่อสถานที่ละเอียดขึ้น (อำเภอ/ตำบล + จังหวัด) ผ่าน BigDataCloud reverse-geocode (ฟรี ไม่ต้องใช้คีย์ ได้ชื่อไทยแม้เครื่องไม่มี Geocoder) fallback เป็น Geocoder ในเครื่อง · แตะการ์ด → popup กลางจอ แสดงเวลาแบบละเอียด (ชม:นาที:วินาที เดินจริง) + วันที่ปฏิทินไทย (วัน+เดือน+พ.ศ.) โดยดึงเวลาจากอินเทอร์เน็ตก่อน (HTTP Date header) ไม่ได้ค่อยใช้นาฬิกาเครื่อง"
+  "versionCode": 62,
+  "versionName": "3.1.17",
+  "apkUrl": "https://github.com/kotwatthana/VNLauncher/releases/download/V3.1.17/NLauncher-v3.1.17-debug.apk",
+  "notes": "V3.1.17 (เดโม): ย้าย popup เวลา/วันที่ ไปที่ 'การ์ดเวลา' (นาฬิกา) แทนการ์ดเพลง — แตะการ์ดนาฬิกา → popup กลางจอ เวลาละเอียด (ชม:นาที:วินาที เดินจริง) + วันที่ปฏิทินไทย (วัน+เดือน+พ.ศ.) ดึงเวลาจากอินเทอร์เน็ตก่อน ไม่ได้ค่อยใช้นาฬิกาเครื่อง · การ์ดเพลงแตะไม่ทำอะไรแล้ว (ปุ่มเพลง/ปุ่มสลับปกติ)"
 }
