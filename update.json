@@ -1,6 +1,6 @@
 {
-  "versionCode": 35,
-  "versionName": "3.0.1",
-  "apkUrl": "https://github.com/kotwatthana/VNLauncher/releases/download/V3.0.1/NLauncher-v3.0.1-debug.apk",
-  "notes": "V3.0.1 (เวอร์ชันจริง): แก้ QR หน้าโหลดแอป NETA-GPS ให้สแกนแล้วโหลดไฟล์ติดตั้งตัวล่าสุดทันที ไม่ต้องกดเอง (ชี้ลิงก์ดาวน์โหลดตรง)"
+  "versionCode": 67,
+  "versionName": "3.2.0",
+  "apkUrl": "https://github.com/kotwatthana/VNLauncher/releases/download/V3.2.0/NLauncher-v3.2.0-debug.apk",
+  "notes": "V3.2.0 (เวอร์ชันจริง): ADAS ปิดอัตโนมัติ (คนเดินเท้า/เลน/เบรกฉุกเฉิน) · การ์ดเพลงสลับเป็นสภาพอากาศ (V2) · แตะการ์ดนาฬิกาดูปฏิทินทั้งเดือน · ธีม สว่าง/มืด/ตามระบบ · รูปจากมือถือไม่หมุนเพี้ยน · ไฟล์เส้นทางใช้แล้วลบ · ปุ่มติดตั้ง MicroG RE · อัพเดทเด้งเตือนเอง · เครื่องช่องเดโมจะย้ายมาช่องเวอร์ชันจริงหลังติดตั้งตัวนี้"
 }
