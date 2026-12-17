@@ -1,6 +1,6 @@
 {
-  "versionCode": 64,
-  "versionName": "3.1.19",
-  "apkUrl": "https://github.com/kotwatthana/VNLauncher/releases/download/V3.1.19/NLauncher-v3.1.19-debug.apk",
-  "notes": "V3.1.19 (เดโม): เพิ่มตัวเลือก 'ธีม' ในตั้งค่า → หน้าตา — สว่าง / มืด / ตามระบบ (ค่าเริ่มต้น=มืด เหมือนเดิม) เปลี่ยนแล้วมีผลทั้งแอป (หน้าหลัก+ตั้งค่า+popup ปฏิทิน) · ธีมสว่างใช้ชุดสีใหม่ (พื้นขาว ตัวอักษรเข้ม) ธีมมืดใช้ชุดสีเดิม"
+  "versionCode": 65,
+  "versionName": "3.1.20",
+  "apkUrl": "https://github.com/kotwatthana/VNLauncher/releases/download/V3.1.20/NLauncher-v3.1.20-debug.apk",
+  "notes": "V3.1.20 (เดโม): ไฟล์เส้นทางจากมือถือ (.xml .gpx .kml .kmz) ใช้แล้วลบ — อ่านจุดหมาย → สั่ง Google Maps นำทาง → ลบทันที + ล้างไฟล์ xml ที่ค้างใน Download/NETA (เก็บแค่ไฟล์ทั่วไป รูป เพลง) · หน้าอัพเดทเพิ่มปุ่ม 'ติดตั้ง MicroG RE 7.6.2' (มากับแอป) · แก้ธีม: สลับสว่าง/มืดแล้วหน้าหลักเปลี่ยนทันที ไม่ต้องบังคับปิด · ไฟล์อัพเดทใหญ่ขึ้น ~68 MB (รวม MicroG)"
 }
