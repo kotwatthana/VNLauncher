@@ -1,6 +1,6 @@
 {
-  "versionCode": 65,
-  "versionName": "3.1.20",
-  "apkUrl": "https://github.com/kotwatthana/VNLauncher/releases/download/V3.1.20/NLauncher-v3.1.20-debug.apk",
-  "notes": "V3.1.20 (เดโม): ไฟล์เส้นทางจากมือถือ (.xml .gpx .kml .kmz) ใช้แล้วลบ — อ่านจุดหมาย → สั่ง Google Maps นำทาง → ลบทันที + ล้างไฟล์ xml ที่ค้างใน Download/NETA (เก็บแค่ไฟล์ทั่วไป รูป เพลง) · หน้าอัพเดทเพิ่มปุ่ม 'ติดตั้ง MicroG RE 7.6.2' (มากับแอป) · แก้ธีม: สลับสว่าง/มืดแล้วหน้าหลักเปลี่ยนทันที ไม่ต้องบังคับปิด · ไฟล์อัพเดทใหญ่ขึ้น ~68 MB (รวม MicroG)"
+  "versionCode": 66,
+  "versionName": "3.1.21",
+  "apkUrl": "https://github.com/kotwatthana/VNLauncher/releases/download/V3.1.21/NLauncher-v3.1.21-debug.apk",
+  "notes": "V3.1.21 (เดโม): ช่องเดโมเช็คเวอร์ชันจริงด้วย — ถ้าเวอร์ชันจริงใหม่กว่าเดโมจะเด้งบอก · ติดตั้งเวอร์ชันจริงแล้วตัวอัพเดทย้ายไปช่องจริงเองเสมอ จนกว่าจะเปลี่ยนเองในตั้งค่า · ติดตั้งเดโมยังอยู่ช่องเดโม · ช่องจริงเช็คแค่เวอร์ชันจริง"
 }
