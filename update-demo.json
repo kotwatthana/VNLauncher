@@ -1,6 +1,6 @@
 {
-  "versionCode": 66,
-  "versionName": "3.1.21",
-  "apkUrl": "https://github.com/kotwatthana/VNLauncher/releases/download/V3.1.21/NLauncher-v3.1.21-debug.apk",
-  "notes": "V3.1.21 (เดโม): ช่องเดโมเช็คเวอร์ชันจริงด้วย — ถ้าเวอร์ชันจริงใหม่กว่าเดโมจะเด้งบอก · ติดตั้งเวอร์ชันจริงแล้วตัวอัพเดทย้ายไปช่องจริงเองเสมอ จนกว่าจะเปลี่ยนเองในตั้งค่า · ติดตั้งเดโมยังอยู่ช่องเดโม · ช่องจริงเช็คแค่เวอร์ชันจริง"
+  "versionCode": 68,
+  "versionName": "3.2.1",
+  "apkUrl": "https://github.com/kotwatthana/VNLauncher/releases/download/V3.2.1/NLauncher-v3.2.1-debug.apk",
+  "notes": "V3.2.1 (เดโม): แก้ GPS แบบ USB ไปจับโมเด็ม 4G (SimTech) ในเครื่องผิดตัวจนเน็ต/T-Box หลุด — ตอนนี้ข้ามโมเด็มทุกยี่ห้อ ใช้แค่ GPS จริง · เพิ่ม 'ดูบันทึกแอปหลุด' ในตั้งค่า → อัพเดท (บันทึก crash / หน่วยความจำต่ำ / ถูกปิดจากภายนอก)"
 }
