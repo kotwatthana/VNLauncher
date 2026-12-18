@@ -1,6 +1,6 @@
 {
-  "versionCode": 70,
-  "versionName": "3.2.3",
-  "apkUrl": "https://github.com/kotwatthana/VNLauncher/releases/download/V3.2.3/NLauncher-v3.2.3-debug.apk",
-  "notes": "V3.2.3 (เดโม): เปิด YouTube/Google Maps ลื่นขึ้น — ปุ่มลอยไม่รับสัญญาณทุกครั้งที่แอปอื่นวาดจอแล้ว (รับเฉพาะตอนกดปิด ADAS) · ปุ่มลอยและปิด ADAS ใช้ได้เหมือนเดิม"
+  "versionCode": 71,
+  "versionName": "3.2.4",
+  "apkUrl": "https://github.com/kotwatthana/VNLauncher/releases/download/V3.2.4/NLauncher-v3.2.4-debug.apk",
+  "notes": "V3.2.4 (เดโม): หน้าแรกใหม่สไตล์ศูนย์ควบคุม — แถบแอปซ้าย (จัดเอง/A–Z) · การ์ดสองฝั่งกระจกโปร่งแสงเห็นขอบ ยาวสุดจอ · ศูนย์ควบคุมขวา (A/C · Wi‑Fi · ตั้งค่าระบบ · ล้างการแจ้งเตือน · GPS Bridge · รับไฟล์ · ADAS ตามรุ่น) · สไลเดอร์แนวตั้ง อุณหภูมิ/พัดลม/หรี่แสง 0–85% (dim ครอบทั้งจอรวม nav bar) · วอลเปเปอร์ในแอป 2 รูป (ขาวดำ/หมอก) · V2 และ X มี ADAS, V ไม่มี · ไอคอน GPS ใหม่ + ตั้งค่า launcher เป็นจุดสามจุด · ทดสอบบน emulator (ยังไม่ทดสอบบนจอรถจริง)"
 }
