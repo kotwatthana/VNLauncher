@@ -1,6 +1,6 @@
 {
-  "versionCode": 68,
-  "versionName": "3.2.1",
-  "apkUrl": "https://github.com/kotwatthana/VNLauncher/releases/download/V3.2.1/NLauncher-v3.2.1-debug.apk",
-  "notes": "V3.2.1 (เดโม): แก้ GPS แบบ USB ไปจับโมเด็ม 4G (SimTech) ในเครื่องผิดตัวจนเน็ต/T-Box หลุด — ตอนนี้ข้ามโมเด็มทุกยี่ห้อ ใช้แค่ GPS จริง · เพิ่ม 'ดูบันทึกแอปหลุด' ในตั้งค่า → อัพเดท (บันทึก crash / หน่วยความจำต่ำ / ถูกปิดจากภายนอก)"
+  "versionCode": 69,
+  "versionName": "3.2.2",
+  "apkUrl": "https://github.com/kotwatthana/VNLauncher/releases/download/V3.2.2/NLauncher-v3.2.2-debug.apk",
+  "notes": "V3.2.2 (เดโม): แก้ launcher โดนปิดตอนเปิด YouTube/Maps — แอปปิด DuraSpeed (MediaTek) ให้เองทุกครั้งที่เริ่มทำงาน (ต้องให้สิทธิ์ WRITE_SECURE_SETTINGS ผ่าน adb แบบเดียวกับ ADAS) · รวม 3.2.1: USB GPS ไม่จับโมเด็ม 4G + 'ดูบันทึกแอปหลุด'"
 }
