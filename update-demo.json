@@ -1,6 +1,6 @@
 {
-  "versionCode": 69,
-  "versionName": "3.2.2",
-  "apkUrl": "https://github.com/kotwatthana/VNLauncher/releases/download/V3.2.2/NLauncher-v3.2.2-debug.apk",
-  "notes": "V3.2.2 (เดโม): แก้ launcher โดนปิดตอนเปิด YouTube/Maps — แอปปิด DuraSpeed (MediaTek) ให้เองทุกครั้งที่เริ่มทำงาน (ต้องให้สิทธิ์ WRITE_SECURE_SETTINGS ผ่าน adb แบบเดียวกับ ADAS) · รวม 3.2.1: USB GPS ไม่จับโมเด็ม 4G + 'ดูบันทึกแอปหลุด'"
+  "versionCode": 70,
+  "versionName": "3.2.3",
+  "apkUrl": "https://github.com/kotwatthana/VNLauncher/releases/download/V3.2.3/NLauncher-v3.2.3-debug.apk",
+  "notes": "V3.2.3 (เดโม): เปิด YouTube/Google Maps ลื่นขึ้น — ปุ่มลอยไม่รับสัญญาณทุกครั้งที่แอปอื่นวาดจอแล้ว (รับเฉพาะตอนกดปิด ADAS) · ปุ่มลอยและปิด ADAS ใช้ได้เหมือนเดิม"
 }
