@@ -1,6 +1,6 @@
 {
-  "versionCode": 76,
-  "versionName": "3.2.9",
-  "apkUrl": "https://github.com/kotwatthana/VNLauncher/releases/download/V3.2.9/NLauncher-v3.2.9-debug.apk",
-  "notes": "V3.2.9 (เดโม): แก้ launcher เด้งตอนเปิด Maps/YouTube บางคัน — ถ้า DuraSpeed กลับมาทำงานหลังรีบูตทั้งที่ค่าเป็น 0 แอปจะสลับค่า 1→0 ให้ปิดจริง · รวมทุกอย่างจาก 3.2.8"
+  "versionCode": 77,
+  "versionName": "3.2.10",
+  "apkUrl": "https://github.com/kotwatthana/VNLauncher/releases/download/V3.2.10/NLauncher-v3.2.10-debug.apk",
+  "notes": "V3.2.10 (เดโม): NETA V ขนาด 'ปกติ' การ์ดไม่ล้นแล้ว (เครื่องที่ตั้ง 'เล็ก' ไว้ย้ายเป็น 'ปกติ' ให้เอง ขนาดเท่าเดิม) · V2/X เหมือนเดิม · รวม 3.2.9"
 }
