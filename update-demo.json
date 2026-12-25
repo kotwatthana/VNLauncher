@@ -1,6 +1,6 @@
 {
-  "versionCode": 77,
-  "versionName": "3.2.10",
-  "apkUrl": "https://github.com/kotwatthana/VNLauncher/releases/download/V3.2.10/NLauncher-v3.2.10-debug.apk",
-  "notes": "V3.2.10 (เดโม): NETA V ขนาด 'ปกติ' การ์ดไม่ล้นแล้ว (เครื่องที่ตั้ง 'เล็ก' ไว้ย้ายเป็น 'ปกติ' ให้เอง ขนาดเท่าเดิม) · V2/X เหมือนเดิม · รวม 3.2.9"
+  "versionCode": 79,
+  "versionName": "3.4.0",
+  "apkUrl": "https://github.com/kotwatthana/VNLauncher/releases/download/V3.4.0/NLauncher-v3.4.0-debug.apk",
+  "notes": "V3.4.0 (เดโม): หน้าหลักแบบแก้ว นาฬิกาตัวหนา การ์ดแบตพร้อมกราฟใช้พลังงาน · การ์ด EV Station ใกล้ฉัน แผนที่ OpenStreetMap นำทางในการ์ด (ไม่มีเสียง) · เสียบบอร์ดผ่าน USB แล้วใช้เอง · หน้าวินิจฉัยรถ และ CAN Monitor · แผง Wi-Fi ใหม่ · ปุ่ม Home ปิดหน้าแอปทั้งหมด · พื้นหลังไม่มีฟิล์มทับ · ยังไม่ได้เทสบนจอรถ"
 }
