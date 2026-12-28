@@ -1,6 +1,6 @@
 {
-  "versionCode": 90,
-  "versionName": "3.6.7",
-  "apkUrl": "https://github.com/kotwatthana/VNLauncher/releases/download/V3.6.7/NLauncher-v3.6.7-debug.apk",
-  "notes": "V3.6.7 (เดโม): เจอต้นเหตุ NETA V ค้างจริง = แผนที่ 3D ทำ GPU ค้าง (ยืนยันจาก ANR บนจอ) · V (และจอ RAM < 6GB) เปลี่ยนไปใช้แผนที่ 2D ที่เบากว่า · V2 ยังได้ 3D · ไทล์ 2D เปลี่ยนเป็น Esri ให้โหลดได้บนจอ · แก้คีย์บอร์ดปรับขนาดไม่ติด (อ่าน pref ข้าม process) · เพิ่มสวิตช์ปิดกระจกใส การ์ดแผนที่สถานีชาร์จ + การ์ดแบต (ตั้งค่า → หน้าตา)"
+  "versionCode": 92,
+  "versionName": "3.6.9",
+  "apkUrl": "https://github.com/kotwatthana/VNLauncher/releases/download/V3.6.9/NLauncher-v3.6.9-debug.apk",
+  "notes": "V3.6.9 (เดโม): สวิตช์ใหม่ 'แสดงการ์ดแผนที่สถานีชาร์จ' + 'แสดงการ์ดแบตเตอรี่' (ตั้งค่า → หน้าตา) — ปิดแล้ว 'ซ่อนทั้งการ์ด' และการ์ดแผนที่หยุดเรนเดอร์ (ลดโหลดบน V) · รวมของ 3.6.7: NETA V ใช้แผนที่ 2D แก้อาการค้างจาก GPU 3D · ไทล์ Esri · คีย์บอร์ดปรับขนาดได้จริง"
 }
