@@ -1,6 +1,6 @@
 {
-  "versionCode": 88,
-  "versionName": "3.6.5",
-  "apkUrl": "https://github.com/kotwatthana/VNLauncher/releases/download/V3.6.5/NLauncher-v3.6.5-debug.apk",
-  "notes": "V3.6.5 (เดโม): แก้อาการ NETA V ค้าง — แผนที่การ์ด EV (3D) อนิเมตไม่หยุดตอนจอด ตอนนี้ตั้งกล้องทันทีไม่ไล่กล้อง · ปิด DuraSpeed + background power saving ให้เองจากในแอป (ครบ 4 ค่า) · คงแท็บปรับขนาดคีย์บอร์ดจาก 3.6.4"
+  "versionCode": 90,
+  "versionName": "3.6.7",
+  "apkUrl": "https://github.com/kotwatthana/VNLauncher/releases/download/V3.6.7/NLauncher-v3.6.7-debug.apk",
+  "notes": "V3.6.7 (เดโม): เจอต้นเหตุ NETA V ค้างจริง = แผนที่ 3D ทำ GPU ค้าง (ยืนยันจาก ANR บนจอ) · V (และจอ RAM < 6GB) เปลี่ยนไปใช้แผนที่ 2D ที่เบากว่า · V2 ยังได้ 3D · ไทล์ 2D เปลี่ยนเป็น Esri ให้โหลดได้บนจอ · แก้คีย์บอร์ดปรับขนาดไม่ติด (อ่าน pref ข้าม process) · เพิ่มสวิตช์ปิดกระจกใส การ์ดแผนที่สถานีชาร์จ + การ์ดแบต (ตั้งค่า → หน้าตา)"
 }
