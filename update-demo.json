@@ -1,6 +1,6 @@
 {
-  "versionCode": 87,
-  "versionName": "3.6.4",
-  "apkUrl": "https://github.com/kotwatthana/VNLauncher/releases/download/V3.6.4/NLauncher-v3.6.4-debug.apk",
-  "notes": "V3.6.4 (เดโม): เพิ่มแท็บ 'คีย์บอร์ด' ในหน้าตั้งค่า — ปรับขนาด (ความสูง) คีย์บอร์ดของ NLauncher ได้ 4 ระดับ เล็ก/ปกติ/ใหญ่/ใหญ่มาก · สวิตช์เปิด/ปิดคีย์บอร์ดย้ายมาอยู่ที่แท็บนี้ (เดิมอยู่แท็บหน้าหลัก) · ค่าขนาดมีผลเมื่อเปิดคีย์บอร์ดขึ้นมาใหม่ · ใช้ได้เฉพาะคีย์บอร์ดของ NLauncher เอง · ไม่กระทบการใช้งานอื่น"
+  "versionCode": 88,
+  "versionName": "3.6.5",
+  "apkUrl": "https://github.com/kotwatthana/VNLauncher/releases/download/V3.6.5/NLauncher-v3.6.5-debug.apk",
+  "notes": "V3.6.5 (เดโม): แก้อาการ NETA V ค้าง — แผนที่การ์ด EV (3D) อนิเมตไม่หยุดตอนจอด ตอนนี้ตั้งกล้องทันทีไม่ไล่กล้อง · ปิด DuraSpeed + background power saving ให้เองจากในแอป (ครบ 4 ค่า) · คงแท็บปรับขนาดคีย์บอร์ดจาก 3.6.4"
 }
